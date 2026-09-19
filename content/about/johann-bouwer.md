@@ -1,7 +1,7 @@
 ---
 title: "Johann Bouwer"
 publishdate: 2023-04-14T10:33:53+02:00
-description: Johann Bouwer is a PhD candidate and assistant lecturer in mechanical engineering at the University of Pretoria, writing about radial basis function models.
+description: Johann Bouwer is a data scientist working on Bayesian modelling, causal inference and marketing analytics, with a PhD in mechanical engineering.
 draft: false
 toc: true
 build:
@@ -14,7 +14,7 @@ Welcome to the landing page of Johann Bouwer.
 
 ### :ramen: Who is Johann Bouwer?
 
-Content loading...
+I am a data scientist working on Bayesian modelling, causal inference and marketing analytics. I hold a PhD in Mechanical Engineering from the University of Pretoria on numerical optimisation and gradient-enhanced surrogate models — the subject of [my first post here](/sjmelck_pages/blog/rbf-models/) — and I now apply that same quantitative foundation to statistical modelling of business problems. Day to day that means hierarchical models in [PyMC](https://www.pymc.io/), customer lifetime value and marketing mix models, and causal inference from synthetic control and geo-experiments. I am drawn to problems where a decision has to be made under uncertainty and quantifying that uncertainty is part of the answer.
 
 ### :heart: Fun question
 
